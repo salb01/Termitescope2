@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Prevent body scroll bounce on iOS */
+html, body {
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Remove default input appearance on iOS */
+input[type="date"],
+input[type="time"] {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Mapbox GL overrides — hide default logo/attribution for clean MVP UI */
+.mapboxgl-ctrl-logo {
+  display: none !important;
+}
+
+/* Draw button styling */
+.mapboxgl-ctrl-group button {
+  border-radius: 8px !important;
+}
+
+.mapboxgl-ctrl-group {
+  border-radius: 10px !important;
+  overflow: hidden;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 2px; }
+
+/* Smooth scrolling */
+html { scroll-behavior: smooth; }
+
+/* Tap highlight removal on mobile */
+* { -webkit-tap-highlight-color: transparent; }
